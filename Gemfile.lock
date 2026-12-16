@@ -1,11 +1,11 @@
 PATH
   remote: .
   specs:
-    rapidmail (0.2.2)
+    rapidmail (0.2.3)
       base64 (~> 0.3.0)
       faraday (~> 2.0)
       json (~> 2.0)
-      rubyzip (~> 2.0)
+      rubyzip (>= 2.0, < 4)
 
 GEM
   remote: https://rubygems.org/
@@ -112,7 +112,7 @@ DEPENDENCIES
   yard (~> 0.9.37)
 
 RUBY VERSION
-   ruby 3.3.6p108
+   ruby 3.4.13p195
 
 BUNDLED WITH
-   2.5.23
+   2.7.2
