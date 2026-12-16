@@ -1,5 +1,9 @@
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-16
+
+- Allow rubyzip 3.x
+
 ## [0.2.1] - 2025-01-22
 
 - Bugfix: Update import method to accept parameters for recipient import
